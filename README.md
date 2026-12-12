@@ -1,6 +1,6 @@
 # Hope at Home: Mothers' Expectations for the Future and Violent Child Discipline in Bangladesh
 
-Replication code for the paper by **Labiba Tasnim** and **Najli Nawar Alam**.
+Replication code for the paper by **Labiba Tasnim**, **Najli Nawar Alam** and **Kasfia Tasnim**.
 
 The study uses the Bangladesh Multiple Indicator Cluster Survey (MICS) 2019. It tests whether mothers' expectations for the coming year and their perceived change over the past year are associated with violent child discipline, independently of their current life satisfaction and happiness. The analytic sample is 26,650 mother–child pairs (children aged 5–14).
 
