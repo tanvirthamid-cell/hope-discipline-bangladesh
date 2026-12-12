@@ -1,0 +1,41 @@
+{
+  "n_psu": 3220,
+  "n_strata": 128,
+  "design_df": 3092,
+  "n_primary": 26650,
+  "LS3_dist": {
+    "1": 58.3,
+    "2": 31.2,
+    "3": 10.6
+  },
+  "LS2_mean": [
+    5.51821603857457,
+    0.018106865344981446
+  ],
+  "LS2_sd": 2.1333798514286175,
+  "LS4_DK_n_among_linked_mothers": 332,
+  "holm_secondary_LS4_M2": {
+    "severe": 1.8971469804688823e-14,
+    "physical": 0.0801697645063048,
+    "psych": 0.15589260774742786
+  },
+  "ordinal_converged": false,
+  "ordinal_msg": "Desired error not necessarily achieved due to precision loss.",
+  "ordinal_gradnorm": 2.9802322387695312e-08,
+  "ml_any_viol": {
+    "converged": true,
+    "n": 26650,
+    "clusters": 3220,
+    "icc": 0.08780676052267032
+  },
+  "ml_severe": {
+    "converged": true,
+    "n": 26650,
+    "clusters": 3220,
+    "icc": 0.08281513758174545
+  },
+  "prev": {
+    "any_viol": 0.9014314403852669,
+    "severe": 0.30407061055823115
+  }
+}
