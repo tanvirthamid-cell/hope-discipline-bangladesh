@@ -193,7 +193,9 @@ def ame(fit, var_prefix, levels):
     for lv in levels:
         diff = out[lv][0] - out[None][0]; g = out[lv][1] - out[None][1]
         se = float(np.sqrt(g @ fit["V"] @ g))
+        se_p = {k: float(np.sqrt(out[k][1] @ fit["V"] @ out[k][1])) for k in (None, lv)}
         rows.append(dict(term=f"{var_prefix}_{lv}", pred_ref=out[None][0], pred_level=out[lv][0],
+                         pred_ref_se=se_p[None], pred_level_se=se_p[lv],
                          AME_pp=100 * diff, lo_pp=100 * (diff - 1.96 * se), hi_pp=100 * (diff + 1.96 * se)))
     return rows
 

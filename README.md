@@ -25,7 +25,11 @@ pip install -r requirements.txt
 python analysis.py "path/to/Bangladesh MICS6 SPSS Datasets" output
 ```
 
-The run takes about a minute.
+```bash
+python figures.py output figures
+```
+
+The analysis takes about a minute. `figures.py` draws the three figures from the tables in `output/`, so it also runs without the MICS data.
 
 ## Methods in brief
 
@@ -58,3 +62,11 @@ The `output/` folder holds the result tables reported in the paper.
 | `multilevel_M2.csv` | Random-intercept models and intraclass correlations |
 | `evalues.csv` | E-values |
 | `summary.json` | Design information and summary statistics |
+
+The `figures/` folder holds each figure as PNG (300 dpi) and PDF.
+
+| File | Contents |
+| --- | --- |
+| `figure1_predicted_probability` | Figure 1: adjusted probability of each outcome by mother's expectation |
+| `figure2_two_time_frames` | Figure 2: past-year decline and expecting worse, by outcome |
+| `figure3_sensitivity` | Figure 3: sensitivity analyses for severe physical punishment |
